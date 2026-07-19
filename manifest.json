@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Resource pack template. Edit file di dalam folder textures dengan nama yang sama seperti di Vanilla.",
+    "name": "Custom Resource Pack",
+    "uuid": "PASTE UUID 1 IN HERE",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Custom Textures",
+      "type": "resources",
+      "uuid": "PASTE UUID 2 IN HERE",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
