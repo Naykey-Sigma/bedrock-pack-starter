@@ -1,4 +1,4 @@
-![Template Banner](https://c.termai.cc/a116/xgaYmzd.jpg)
+![Template Banner](https://files.catbox.moe/ckg8lg.jpg)
 
 # Template Resource Pack Minecraft Bedrock 🇮🇩
 *(English version below)*
